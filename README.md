@@ -29,7 +29,7 @@
 ## Локальный запуск
 
 ```bash
-git clone https://github.com
+git clone https://github.com/pahunoffser-wq/cognitive-monitor
 cd cognitive-monitor
 
 python3 -m venv venv
